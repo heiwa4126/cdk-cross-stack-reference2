@@ -9,7 +9,7 @@
 		"format": "oxfmt",
 		"lint": "oxlint",
 		"check": "oxfmt && oxlint --fix",
-		"test": "jest",
+		"test": "node --strip-types --test test/*.test.ts",
 		"bootstrap": ". ./.env && cdk bootstrap",
 		"list": "cdk list",
 		"synth": "cdk synth",
@@ -25,12 +25,8 @@
 		"constructs": "^10.8.1"
 	},
 	"devDependencies": {
-		"@types/jest": "^30.0.0",
 		"@types/node": "26.6.11",
 		"aws-cdk": "2.1149.0",
-		"jest": "^30.5.2",
-		"ts-jest": "^29.4.15",
-		"ts-node": "^10.9.2",
 		"tsx": "^4.23.15",
 		"typescript": "~7.0.2"
 	}

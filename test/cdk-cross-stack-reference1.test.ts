@@ -1,3 +1,5 @@
+const { test } = require('node:test');
+
 // import * as cdk from 'aws-cdk-lib';
 // import { Template } from 'aws-cdk-lib/assertions';
 // import * as CdkCrossStackReference1 from '../lib/cdk-cross-stack-reference2-stack';
