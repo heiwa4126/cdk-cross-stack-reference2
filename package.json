@@ -18,7 +18,8 @@
 		"destroy": ". ./.env && cdk destroy --all",
 		"build": "tsc",
 		"watch": "tsc -w",
-		"cdk": "cdk"
+		"cdk": "cdk",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"aws-cdk-lib": "2.278.0",
